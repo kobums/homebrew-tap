@@ -1,6 +1,6 @@
 cask "eden" do
-  version "0.4.0"
-  sha256 "351e494dc61519fb75f79ec80a207ce722ea571588849816bea174c5700c41f0"
+  version "0.4.1"
+  sha256 "f6cc81fd2b73c0d23013e790c741a671bfee1def41b59ec4ca2f09019425e7c8"
 
   url "https://github.com/kobums/eden/releases/download/v#{version}/eden-#{version}.zip"
   name "eden"
